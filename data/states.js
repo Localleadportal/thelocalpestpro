@@ -1321,9 +1321,12 @@ const COLORADO = {
   ],
 };
 
+const { NEW_YORK } = require('./states-ny');
+
 const STATES = {
   [GEORGIA.slug]: GEORGIA,
   [COLORADO.slug]: COLORADO,
+  [NEW_YORK.slug]: NEW_YORK,
 };
 
 function getStatePage(slug) {
